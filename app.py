@@ -27,7 +27,7 @@ SECRET_IV = b'6oyZDr22E3ychjM%'
 TARGET_URL = "https://loginbp.ggpolarbear.com/MajorModifyNickname"
 MAJOR_LOGIN_URL = "https://loginbp.ggblueshark.com/MajorLogin"
 
-GAME_VERSION = "OB53"
+GAME_VERSION = "OB54"
 UNITY_VERSION = "2018.4.11f1"
 USER_AGENT = "Dalvik/2.1.0 (Linux; U; Android 11; SM-A305F Build/RP1A.200720.012)"
 DEVELOPERS = "@spideyabd And @INDRAJIT_1M"
@@ -117,7 +117,7 @@ def perform_majorlogin(access_token, open_id):
         game_data.timestamp = "2024-12-05 18:15:32"
         game_data.game_name = "free fire"
         game_data.game_version = 1
-        game_data.version_code = "1.108.3"
+        game_data.version_code = "1.126.2"
         game_data.os_info = "Android OS 9 / API-28 (PI/rel.cjw.20220518.114133)"
         game_data.device_type = "Handheld"
         game_data.network_provider = "Verizon Wireless"
